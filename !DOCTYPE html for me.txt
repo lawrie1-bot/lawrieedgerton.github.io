@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Lawrie Edgerton - Survival Commons</title>
+</head>
+<body>
+  <h1>Hello world! lawrieedgerton.github.io is live 🎉</h1>
+</body>
+</html>
